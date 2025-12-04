@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ComicFlix - Stream Your Fave Comics!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Orbitron:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">
+            <img src="images/logo.png" alt="ComicFlix Logo">
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">New Releases</a></li>
+                <li><a href="#">Genres <i class="fas fa-caret-down"></i></a>
+                    <ul class="dropdown">
+                        <li><a href="#">Action</a></li>
+                        <li><a href="#">Sci-Fi</a></li>
+                        <li><a href="#">Fantasy</a></li>
+                        <li><a href="#">Horror</a></li>
+                        <li><a href="#">Comedy</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">My List</a></li>
+            </ul>
+        </nav>
+        <div class="user-actions">
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+            <div class="profile-dropdown">
+                <img src="https://i.pravatar.cc/40?img=68" alt="User Avatar" class="avatar">
+                <i class="fas fa-caret-down"></i>
+                <ul class="dropdown">
+                    <li><a href="#">Account</a></li>
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">Sign Out</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="banner-content">
+                <h1>Astro-Beat</h1>
+                <p>Stream thousands of comics. Anytime, anywhere.</p>
+                <div class="banner-actions">
+                    <button class="btn play-btn"><i class="fas fa-play"></i> Browse Now</button>
+                    <button class="btn info-btn"><i class="fas fa-info-circle"></i> Latest Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="comic-row">
+            <h2>Trending Now</h2>
+            <div class="slider-container">
+                <button class="slider-arrow left"><i class="fas fa-chevron-left"></i></button>
+                <div class="comics-wrapper">
+                    <div class="comic-card">
+                        <img src="images/comic1.jpg" alt="Cyber-Robot">
+                        <div class="card-overlay">
+                            <h3>Cyber-Robot</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic2.jpg" alt="Kaiju Buddy">
+                        <div class="card-overlay">
+                            <h3>Kaiju Buddy</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic3.jpg" alt="Quantum Quest">
+                        <div class="card-overlay">
+                            <h3>Quantum Quest</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic4.jpg" alt="Time-Traveling Academy">
+                        <div class="card-overlay">
+                            <h3>Time-Traveling Academy</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic5.jpg" alt="Pirate Planet">
+                        <div class="card-overlay">
+                            <h3>Pirate Planet</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic6.jpg" alt="Starfall Chronicles">
+                        <div class="card-overlay">
+                            <h3>Starfall Chronicles</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="comic-card">
+                        <img src="images/comic7.jpg" alt="Galactic Guardians">
+                        <div class="card-overlay">
+                            <h3>Galactic Guardians</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic8.jpg" alt="Mystic Blade">
+                        <div class="card-overlay">
+                            <h3>Mystic Blade</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic9.jpg" alt="Neon Ninja">
+                        <div class="card-overlay">
+                            <h3>Neon Ninja</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic10.jpg" alt="Cosmic Chaos">
+                        <div class="card-overlay">
+                            <h3>Cosmic Chaos</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic11.jpg" alt="Mythic Monsters">
+                        <div class="card-overlay">
+                            <h3>Mythic Monsters</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comic-card">
+                        <img src="images/comic12.jpg" alt="Vortex Vixens">
+                        <div class="card-overlay">
+                            <h3>Vortex Vixens</h3>
+                            <div class="overlay-actions">
+                                <button class="overlay-btn"><i class="fas fa-play"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-plus"></i></button>
+                                <button class="overlay-btn"><i class="fas fa-info-circle"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-arrow right"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section class="comic-row">
+            <h2>New Releases</h2>
+            <div class="slider-container">
+                <button class="slider-arrow left"><i class="fas fa-chevron-left"></i></button>
+                <div class="comics-wrapper">
+                    <div class="comic-card"><img src="images/comic6.jpg" alt="Starfall Chronicles"><div class="card-overlay"><h3>Starfall Chronicles</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic7.jpg" alt="Galactic Guardians"><div class="card-overlay"><h3>Galactic Guardians</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic8.jpg" alt="Mystic Blade"><div class="card-overlay"><h3>Mystic Blade</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic9.jpg" alt="Neon Ninja"><div class="card-overlay"><h3>Neon Ninja</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic10.jpg" alt="Cosmic Chaos"><div class="card-overlay"><h3>Cosmic Chaos</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic11.jpg" alt="Mythic Monsters"><div class="card-overlay"><h3>Mythic Monsters</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic12.jpg" alt="Vortex Vixens"><div class="card-overlay"><h3>Vortex Vixens</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic1.jpg" alt="Cyber-Robot"><div class="card-overlay"><h3>Cyber-Robot</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                </div>
+                <button class="slider-arrow right"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section class="comic-row">
+            <h2>Your Continue Reading</h2>
+            <div class="slider-container">
+                <button class="slider-arrow left"><i class="fas fa-chevron-left"></i></button>
+                <div class="comics-wrapper">
+                    <div class="comic-card"><img src="images/comic2.jpg" alt="Kaiju Buddy"><div class="card-overlay"><h3>Kaiju Buddy</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic4.jpg" alt="Time-Traveling Academy"><div class="card-overlay"><h3>Time-Traveling Academy</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic8.jpg" alt="Mystic Blade"><div class="card-overlay"><h3>Mystic Blade</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic11.jpg" alt="Mythic Monsters"><div class="card-overlay"><h3>Mythic Monsters</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic1.jpg" alt="Cyber-Robot"><div class="card-overlay"><h3>Cyber-Robot</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic3.jpg" alt="Quantum Quest"><div class="card-overlay"><h3>Quantum Quest</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic5.jpg" alt="Pirate Planet"><div class="card-overlay"><h3>Pirate Planet</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                    <div class="comic-card"><img src="images/comic9.jpg" alt="Neon Ninja"><div class="card-overlay"><h3>Neon Ninja</h3><div class="overlay-actions"><button class="overlay-btn"><i class="fas fa-play"></i></button><button class="overlay-btn"><i class="fas fa-plus"></i></button><button class="overlay-btn"><i class="fas fa-info-circle"></i></button></div></div></div>
+                </div>
+                <button class="slider-arrow right"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-links">
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Help Center</a>
+            <a href="#">Cookie Preferences</a>
+        </div>
+        <div class="social-media">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>&copy; 2023 ComicFlix. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
